@@ -1,0 +1,105 @@
+/* ========== Navbar base ========== */
+.navbar {
+  /* خليه نفس لون خلفية اللوغو (قريب بزاف للأزرق الفاتح ديال لوغوك) */
+  background: #eaf7fb;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 14px 28px;
+  box-sizing: border-box;
+
+  /* إلا بغيتي خط تحت/بوردر خفيف */
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* ========== Logo ========== */
+.navbar__logo {
+  display: inline-flex;
+  align-items: center;
+
+  /* نفس خلفية navbar باش يبان مندمج */
+  background: transparent;
+
+  padding: 6px 8px;
+  border-radius: 10px;
+}
+
+.navbar__logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+/* ========== Links area ========== */
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+/* Links: حيد الزرقة + underline + visited */
+.navbar__link {
+  text-decoration: none;
+  color: #111;
+  font-weight: 600;
+  font-size: 16px;
+
+  padding: 8px 10px;
+  border-radius: 10px;
+
+  transition: transform 0.15s ease, background 0.15s ease, opacity 0.15s ease;
+}
+
+/* مهم: visited مايبقاش بنفسجي */
+.navbar__link:visited {
+  color: #111;
+}
+
+/* hover زوين و نقي */
+.navbar__link:hover {
+  background: rgba(0, 0, 0, 0.06);
+  transform: translateY(-1px);
+}
+
+/* ========== Cart icon ========== */
+.navbar__cart {
+  font-size: 20px;
+  cursor: pointer;
+  user-select: none;
+
+  padding: 8px 10px;
+  border-radius: 10px;
+
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.navbar__cart:hover {
+  background: rgba(0, 0, 0, 0.06);
+  transform: translateY(-1px);
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 520px) {
+  .navbar {
+    padding: 12px 14px;
+  }
+
+  .navbar__link {
+    font-size: 14px;
+    padding: 7px 8px;
+  }
+
+  .navbar__cart {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 360px) {
+  /* إلا بغيتي تخبي WishList فصغار بزاف */
+  .navbar__links .navbar__link:nth-child(2) {
+    display: none;
+  }
+}
+

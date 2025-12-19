@@ -1,0 +1,33 @@
+html, body {
+  overflow-x: hidden;
+}
+
+.hero {
+  width: 100%;
+  padding: 16px 0 24px;
+}
+
+.hero__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.hero__frame {
+  width: 100%;
+  overflow: hidden;       
+  border-radius: 16px;
+  background: #e9eef2;    
+}
+
+.hero__img {
+  width: 100%;
+  height: clamp(240px, 45vw, 460px);
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 16px;
+}
